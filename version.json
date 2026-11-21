@@ -1,0 +1,8 @@
+{
+    "version":  "0.1.8",
+    "lien":  "https://raw.githubusercontent.com/samadajj/kame-maj/main/Kame-0.1.8-arm64.apk",
+    "apk":  "https://raw.githubusercontent.com/samadajj/kame-maj/main/Kame-0.1.8-arm64.apk",
+    "sha256":  "484266c3771aad5410dee432987143019f36fa7c4f9eda3cf75869bcbd8eb0eb",
+    "notes":  "Nouveau : le SÃ©quencier dans l\u0027Atelier (cartes Ã  glisser, alertes, Document propre).",
+    "signature":  "release"
+}
